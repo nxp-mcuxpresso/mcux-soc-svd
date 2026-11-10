@@ -14466,44 +14466,6 @@ SPDX-License-Identifier: BSD-3-Clause
           <resetMask>0xFFFFFFFF</resetMask>
           <fields>
             <field>
-              <name>GDET_EVTCNT_CLR</name>
-              <description>GDET Event Counter Clear</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Not clear</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>Clears</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-            <field>
-              <name>GDET_ERR_CLR</name>
-              <description>GDET Error Clear</description>
-              <bitOffset>1</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Not clear</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>Clears</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-            <field>
               <name>GDET_ISO_SW</name>
               <description>GDET Isolation Control</description>
               <bitOffset>2</bitOffset>
@@ -54422,7 +54384,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>GDET_DLY_CTRL</name>
-          <description>GDET delay control register</description>
+          <description>GDET_DLY_CTRL</description>
           <addressOffset>0x808</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -54431,17 +54393,51 @@ SPDX-License-Identifier: BSD-3-Clause
           <fields>
             <field>
               <name>VOL_SEL</name>
-              <description>GDET Delay Control of the Voltage Mode</description>
+              <description>(Voltage) Mode Selection.</description>
               <bitOffset>0</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
+              <enumeratedValues>
+                <enumeratedValue>
+                  <name>VALUE_0</name>
+                  <description>Drive mode 0.</description>
+                  <value>0</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>VALUE_1</name>
+                  <description>Drive mode 1.</description>
+                  <value>0x1</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>VALUE_2</name>
+                  <description>Drive mode 2.</description>
+                  <value>0x2</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>VALUE_3</name>
+                  <description>Drive mode 3.</description>
+                  <value>0x3</value>
+                </enumeratedValue>
+              </enumeratedValues>
             </field>
             <field>
               <name>SW_VOL_CTRL</name>
-              <description>Select the control of the trim code to the delay line via HW port (0) or SW SFR (1)</description>
+              <description>Software voltage mode selection.</description>
               <bitOffset>2</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
+              <enumeratedValues>
+                <enumeratedValue>
+                  <name>VALUE_0</name>
+                  <description>HW control through GDET volt_sel input pin.</description>
+                  <value>0</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>VALUE_1</name>
+                  <description>SW SFR control through GDET_DLY_CTRL.VOL_SEL.</description>
+                  <value>0x1</value>
+                </enumeratedValue>
+              </enumeratedValues>
             </field>
             <field>
               <name>RFU</name>
@@ -54463,10 +54459,22 @@ SPDX-License-Identifier: BSD-3-Clause
           <fields>
             <field>
               <name>SFT_RST</name>
-              <description>Soft reset for the core reset (SFR configuration will be preseved).This register reads as 0.</description>
+              <description>Soft Reset</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
+              <enumeratedValues>
+                <enumeratedValue>
+                  <name>VALUE_0</name>
+                  <description>No action</description>
+                  <value>0</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>VALUE_1</name>
+                  <description>Reset the GDET module detection logic</description>
+                  <value>0x1</value>
+                </enumeratedValue>
+              </enumeratedValues>
             </field>
           </fields>
         </register>
@@ -74932,44 +74940,6 @@ SPDX-License-Identifier: BSD-3-Clause
           <resetMask>0xFFFFFFFF</resetMask>
           <fields>
             <field>
-              <name>GDET_EVTCNT_CLR</name>
-              <description>GDET Event Counter Clear</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Not clear</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>Clears</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-            <field>
-              <name>GDET_ERR_CLR</name>
-              <description>GDET Error Clear</description>
-              <bitOffset>1</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Not clear</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>Clears</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-            <field>
               <name>GDET_ISO_SW</name>
               <description>GDET Isolation Control</description>
               <bitOffset>2</bitOffset>
@@ -76754,6 +76724,43 @@ SPDX-License-Identifier: BSD-3-Clause
               <description>Beacon</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
+              <access>read-write</access>
+            </field>
+          </fields>
+        </register>
+        <register>
+          <name>ROM_SCRATCH1_POR</name>
+          <description>ROM Scratch 1 on POR</description>
+          <addressOffset>0x830</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0</resetValue>
+          <resetMask>0xFFFFFFFF</resetMask>
+          <fields>
+            <field>
+              <name>DICE_CSR_ENABLE</name>
+              <description>DICE CSR Enable</description>
+              <bitOffset>0</bitOffset>
+              <bitWidth>1</bitWidth>
+              <access>read-write</access>
+              <enumeratedValues>
+                <enumeratedValue>
+                  <name>dice_0</name>
+                  <description>Disable</description>
+                  <value>0</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>dice_1</name>
+                  <description>Enable</description>
+                  <value>0x1</value>
+                </enumeratedValue>
+              </enumeratedValues>
+            </field>
+            <field>
+              <name>ROM_SCRATCH1_POR</name>
+              <description>ROM Scratch 1 on POR</description>
+              <bitOffset>1</bitOffset>
+              <bitWidth>31</bitWidth>
               <access>read-write</access>
             </field>
           </fields>
@@ -157450,7 +157457,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>AHB_PERIPHERAL0_SLAVE_RULE1</name>
-          <description>AHB Peripheral 0 Slaves Rule Register 1</description>
+          <description>AHB Peripheral 0 Targets Rule Register 1</description>
           <addressOffset>0x3C4</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -157699,7 +157706,7 @@ SPDX-License-Identifier: BSD-3-Clause
           <addressOffset>0x3D0</addressOffset>
           <register>
             <name>AHB_PERIPHERAL0_SLAVE_GPIO_RULE</name>
-            <description>AHB Peripheral 0 Slaves GPIOindex Rule Register</description>
+            <description>AHB Peripheral 0 Targets GPIOindex Rule Register</description>
             <addressOffset>0</addressOffset>
             <size>32</size>
             <access>read-write</access>
@@ -157769,7 +157776,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </cluster>
         <register>
           <name>AHB_PERIPHERAL1_SLAVE_RULE</name>
-          <description>AHB Peripheral 1 Slaves Rule Register</description>
+          <description>AHB Peripheral 1 Targets Rule Register</description>
           <addressOffset>0x450</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -159209,7 +159216,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>AHB_PERIPHERAL2_SLAVE_RULE0</name>
-          <description>AHB Peripheral 2 Slave Rule Register 0</description>
+          <description>AHB Peripheral 2 Target Rule Register 0</description>
           <addressOffset>0x490</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -159394,7 +159401,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>AHB_PERIPHERAL2_SLAVE_RULE1</name>
-          <description>AHB Peripheral 2 Slave Rule Register 1</description>
+          <description>AHB Peripheral 2 Target Rule Register 1</description>
           <addressOffset>0x494</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -161834,7 +161841,7 @@ SPDX-License-Identifier: BSD-3-Clause
           <fields>
             <field>
               <name>MEDIA_AHB_PERIPHERAL</name>
-              <description>MEDIA domain AHB Peripheral Slave Rule Register</description>
+              <description>MEDIA domain AHB Peripheral Target Rule Register</description>
               <bitOffset>0</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -161874,7 +161881,7 @@ SPDX-License-Identifier: BSD-3-Clause
           <fields>
             <field>
               <name>MEDIA_APB_PERIPHERAL</name>
-              <description>MEDIA domain APB Peripheral Slave</description>
+              <description>MEDIA domain APB Peripheral Target</description>
               <bitOffset>0</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -162014,14 +162021,14 @@ SPDX-License-Identifier: BSD-3-Clause
             </field>
             <field>
               <name>SEC_VIO_INFO_MASTER_SEC_LEVEL</name>
-              <description>Security Violation Info Master Security Level</description>
+              <description>Security Violation Info Initiator Security Level</description>
               <bitOffset>4</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-only</access>
             </field>
             <field>
               <name>SEC_VIO_INFO_MASTER</name>
-              <description>Security violation master number</description>
+              <description>Security violation initiator number</description>
               <bitOffset>8</bitOffset>
               <bitWidth>5</bitWidth>
               <access>read-only</access>
@@ -162744,7 +162751,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>COMPUTE_ARB0RAM_ACCESS_ENABLE</name>
-          <description>Access enable for COMPUTE domain masters to RAM partitions.</description>
+          <description>Access enable for COMPUTE domain initiators to RAM partitions.</description>
           <addressOffset>0xF80</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -163097,7 +163104,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>SENSE_ARB0RAM_ACCESS_ENABLE</name>
-          <description>Access enable for SENSE domain masters to RAM partitions.</description>
+          <description>Access enable for SENSE domain initiators to RAM partitions.</description>
           <addressOffset>0xF84</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -163450,7 +163457,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MEDIA_ARB0RAM_ACCESS_ENABLE</name>
-          <description>Access enable for MEDIA domain masters to RAM partitions.</description>
+          <description>Access enable for MEDIA domain initiators to RAM partitions.</description>
           <addressOffset>0xF88</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -163803,7 +163810,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>NPU_ARB0RAM_ACCESS_ENABLE</name>
-          <description>Access enable for NPU domain masters to RAM partitions.</description>
+          <description>Access enable for NPU domain initiators to RAM partitions.</description>
           <addressOffset>0xF8C</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -164509,7 +164516,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MASTER_SEC_LEVEL</name>
-          <description>Master Secure Level</description>
+          <description>Initiator Secure Level</description>
           <addressOffset>0xFD0</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -164525,22 +164532,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164554,22 +164561,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164583,22 +164590,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164612,22 +164619,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164641,22 +164648,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164670,22 +164677,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164694,7 +164701,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MASTER_SEC_ANTI_POL_REG</name>
-          <description>Master Secure Level</description>
+          <description>Initiator Secure Level</description>
           <addressOffset>0xFD4</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -164710,22 +164717,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164739,22 +164746,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164768,22 +164775,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164797,22 +164804,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164826,22 +164833,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -164855,22 +164862,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -165096,22 +165103,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>AHBSM0</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBTM</name>
-                  <description>AHB master in tier mode. Can read and write to memories at same or below level.</description>
+                  <description>AHB initiator in tier mode. Can read and write to memories at same or below level.</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM1</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM2</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -165250,22 +165257,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>AHBSM0</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBTM</name>
-                  <description>AHB master in tier mode. Can read and write to memories at same or below level.</description>
+                  <description>AHB initiator in tier mode. Can read and write to memories at same or below level.</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM1</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM2</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -224758,7 +224765,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <description>Request Pending</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
-              <access>read-write</access>
+              <access>read-only</access>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NO_REQUEST_PENDING</name>
@@ -224767,7 +224774,7 @@ SPDX-License-Identifier: BSD-3-Clause
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>REQUEST_PENDING</name>
-                  <description>Request for resynchronization pending</description>
+                  <description>The debugger has written a value into the REQUEST register and it's pending the chip reading REQUEST</description>
                   <value>0x1</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -224777,7 +224784,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <description>DBGMB Overrun Error</description>
               <bitOffset>2</bitOffset>
               <bitWidth>1</bitWidth>
-              <access>read-write</access>
+              <access>read-only</access>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NO_OVERRUN_ERR</name>
@@ -224796,7 +224803,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <description>AHB Overrun Error</description>
               <bitOffset>3</bitOffset>
               <bitWidth>1</bitWidth>
-              <access>read-write</access>
+              <access>read-only</access>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NO_AHB_OVERRUN_ERR</name>
@@ -224815,7 +224822,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <description>Soft Reset</description>
               <bitOffset>4</bitOffset>
               <bitWidth>1</bitWidth>
-              <access>read-write</access>
+              <access>write-only</access>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NO_EFF</name>
@@ -224834,7 +224841,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <description>Chip Reset Request</description>
               <bitOffset>5</bitOffset>
               <bitWidth>1</bitWidth>
-              <access>read-write</access>
+              <access>write-only</access>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NO_EFF</name>
@@ -265039,7 +265046,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>AHB_PERIPHERAL10_SLAVE_RULE0</name>
-          <description>AHB Peripheral 10 Slaves Rule Register 0</description>
+          <description>AHB Peripheral 10 Targets Rule Register 0</description>
           <addressOffset>0x280</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -265166,7 +265173,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>AHB_PERIPHERAL10_SLAVE_RULE1</name>
-          <description>AHB Peripheral 10 Slaves Rule Register 1</description>
+          <description>AHB Peripheral 10 Targets Rule Register 1</description>
           <addressOffset>0x284</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -265807,7 +265814,7 @@ SPDX-License-Identifier: BSD-3-Clause
           <addressOffset>0x2A0</addressOffset>
           <register>
             <name>AHB_PERIPHERAL10_SLAVE_GPIO_RULE</name>
-            <description>AHB Peripheral 10 Slaves GPIOindex Rule Register</description>
+            <description>AHB Peripheral 10 Targets GPIOindex Rule Register</description>
             <addressOffset>0</addressOffset>
             <size>32</size>
             <access>read-write</access>
@@ -267272,7 +267279,7 @@ SPDX-License-Identifier: BSD-3-Clause
           <fields>
             <field>
               <name>MEDIA_AHB_PERIPHERAL</name>
-              <description>MEDIA domain AHB Peripheral Slave Rule Register</description>
+              <description>MEDIA domain AHB Peripheral Target Rule Register</description>
               <bitOffset>0</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -267312,7 +267319,7 @@ SPDX-License-Identifier: BSD-3-Clause
           <fields>
             <field>
               <name>MEDIA_APB_PERIPHERAL</name>
-              <description>MEDIA domain APB Peripheral Slave</description>
+              <description>MEDIA domain APB Peripheral Target</description>
               <bitOffset>0</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -267452,14 +267459,14 @@ SPDX-License-Identifier: BSD-3-Clause
             </field>
             <field>
               <name>SEC_VIO_INFO_MASTER_SEC_LEVEL</name>
-              <description>Security Violation Info Master Security Level</description>
+              <description>Security Violation Info Initiator Security Level</description>
               <bitOffset>4</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-only</access>
             </field>
             <field>
               <name>SEC_VIO_INFO_MASTER</name>
-              <description>Security violation master number</description>
+              <description>Security violation initiator number</description>
               <bitOffset>8</bitOffset>
               <bitWidth>5</bitWidth>
               <access>read-only</access>
@@ -267947,7 +267954,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>COMPUTE_ARB1RAM_ACCESS_ENABLE</name>
-          <description>Access enable for COMPUTE domain masters to RAM partitions.</description>
+          <description>Access enable for COMPUTE domain initiators to RAM partitions.</description>
           <addressOffset>0xF80</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -268186,7 +268193,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>SENSE_ARB1RAM_ACCESS_ENABLE</name>
-          <description>Access enable for SENSE domain masters to RAM partitions.</description>
+          <description>Access enable for SENSE domain initiators to RAM partitions.</description>
           <addressOffset>0xF84</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -268425,7 +268432,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MEDIA_ARB1RAM_ACCESS_ENABLE</name>
-          <description>Access enable for MEDIA domain masters to RAM partitions.</description>
+          <description>Access enable for MEDIA domain initiators to RAM partitions.</description>
           <addressOffset>0xF88</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -269381,7 +269388,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>COMPUTE_APB_PERIPHERAL_ACCESS_ENABLE</name>
-          <description>Access enable for COMPUTE domain masters to common APB peripherals.</description>
+          <description>Access enable for COMPUTE domain initiators to common APB peripherals.</description>
           <addressOffset>0xFA0</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -269601,7 +269608,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>SENSE_APB_PERIPHERAL_ACCESS_ENABLE</name>
-          <description>Access enable for SENSE domain masters to common APB peripherals.</description>
+          <description>Access enable for SENSE domain initiators to common APB peripherals.</description>
           <addressOffset>0xFA4</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -269821,7 +269828,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>COMPUTE_AIPS_PERIPHERAL_ACCESS_ENABLE</name>
-          <description>Access enable for COMPUTE domain masters to common AIPS peripherals.</description>
+          <description>Access enable for COMPUTE domain initiators to common AIPS peripherals.</description>
           <addressOffset>0xFB0</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -270060,7 +270067,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>SENSE_AIPS_PERIPHERAL_ACCESS_ENABLE</name>
-          <description>Access enable for SENSE domain masters to common AIPS peripherals.</description>
+          <description>Access enable for SENSE domain initiators to common AIPS peripherals.</description>
           <addressOffset>0xFB4</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -270299,7 +270306,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MASTER_SEC_LEVEL</name>
-          <description>Master Secure Level</description>
+          <description>Initiator Secure Level</description>
           <addressOffset>0xFD0</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -270315,22 +270322,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -270344,22 +270351,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -270373,22 +270380,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -270402,22 +270409,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -270426,7 +270433,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MASTER_SEC_ANTI_POL_REG</name>
-          <description>Master Secure Level</description>
+          <description>Initiator Secure Level</description>
           <addressOffset>0xFD4</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -270442,22 +270449,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -270471,22 +270478,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -270500,22 +270507,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -270529,22 +270536,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -270770,22 +270777,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>AHBSM0</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBTM</name>
-                  <description>AHB master in tier mode. Can read and write to memories at same or below level.</description>
+                  <description>AHB initiator in tier mode. Can read and write to memories at same or below level.</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM1</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM2</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -270924,22 +270931,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>AHBSM0</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBTM</name>
-                  <description>AHB master in tier mode. Can read and write to memories at same or below level.</description>
+                  <description>AHB initiator in tier mode. Can read and write to memories at same or below level.</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM1</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM2</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -279946,14 +279953,14 @@ SPDX-License-Identifier: BSD-3-Clause
             </field>
             <field>
               <name>SEC_VIO_INFO_MASTER_SEC_LEVEL</name>
-              <description>Security Violation Info Master Security Level</description>
+              <description>Security Violation Info Initiator Security Level</description>
               <bitOffset>4</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-only</access>
             </field>
             <field>
               <name>SEC_VIO_INFO_MASTER</name>
-              <description>Security violation master number</description>
+              <description>Security violation initiator number</description>
               <bitOffset>8</bitOffset>
               <bitWidth>5</bitWidth>
               <access>read-only</access>
@@ -280361,7 +280368,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MASTER_SEC_LEVEL</name>
-          <description>Master Secure Level</description>
+          <description>Initiator Secure Level</description>
           <addressOffset>0xFD0</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -280377,22 +280384,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280406,22 +280413,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280435,22 +280442,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280464,22 +280471,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280493,22 +280500,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280522,22 +280529,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280551,22 +280558,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280580,22 +280587,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280609,22 +280616,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280633,7 +280640,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MASTER_SEC_ANTI_POL_REG</name>
-          <description>Master Secure Level</description>
+          <description>Initiator Secure Level</description>
           <addressOffset>0xFD4</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -280649,22 +280656,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280678,22 +280685,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280707,22 +280714,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280736,22 +280743,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280765,22 +280772,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280794,22 +280801,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280823,22 +280830,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280852,22 +280859,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -280881,22 +280888,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONSECURE_NONPRIV_MASTER</name>
-                  <description>Secure and privileged Master</description>
+                  <description>Secure and privileged Initiator</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>NONSECURE_PRIV_MASTER</name>
-                  <description>Secure and non-privileged Master</description>
+                  <description>Secure and non-privileged Initiator</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_NONPRIV_MASTER</name>
-                  <description>Non-secure and privileged Master</description>
+                  <description>Non-secure and privileged Initiator</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>SECURE_PRIV_MASTER</name>
-                  <description>Non-secure and non-privileged Master</description>
+                  <description>Non-secure and non-privileged Initiator</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -281016,22 +281023,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>AHBSM0</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBTM</name>
-                  <description>AHB master in tier mode. Can read and write to memories at same or below level.</description>
+                  <description>AHB initiator in tier mode. Can read and write to memories at same or below level.</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM1</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM2</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -281170,22 +281177,22 @@ SPDX-License-Identifier: BSD-3-Clause
               <enumeratedValues>
                 <enumeratedValue>
                   <name>AHBSM0</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBTM</name>
-                  <description>AHB master in tier mode. Can read and write to memories at same or below level.</description>
+                  <description>AHB initiator in tier mode. Can read and write to memories at same or below level.</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM1</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>AHBSM2</name>
-                  <description>AHB master in strict mode</description>
+                  <description>AHB initiator in strict mode</description>
                   <value>0x3</value>
                 </enumeratedValue>
               </enumeratedValues>

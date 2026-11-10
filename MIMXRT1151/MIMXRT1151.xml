@@ -3,7 +3,7 @@
   <vendor>nxp.com</vendor>
   <name>MIMXRT1151</name>
   <version>1.0</version>
-  <description>MIMXRT1151DHM8B,MIMXRT1151DVM8B,MIMXRT1151XHM8B,MIMXRT1151XVM8B</description>
+  <description>MIMXRT1151CHM8B,MIMXRT1151CVM8B,MIMXRT1151DHM8B,MIMXRT1151DVM8B,MIMXRT1151XHM8B,MIMXRT1151XVM8B</description>
   <licenseText>
 Copyright 2016-2026 NXP
 SPDX-License-Identifier: BSD-3-Clause
@@ -57414,6 +57414,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>8</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>RXERRCNT_LT_96</name>
@@ -57433,6 +57434,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>9</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>TXERRCNT_LT_96</name>
@@ -57452,6 +57454,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>10</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>stuffing_error_no</name>
@@ -57471,6 +57474,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>11</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>form_error_no</name>
@@ -57490,6 +57494,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>12</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>CRC_error_no</name>
@@ -57509,6 +57514,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>13</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ACK_error_no</name>
@@ -57528,6 +57534,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>14</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>bit0_error_no</name>
@@ -57547,6 +57554,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>15</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>bit1_error_no</name>
@@ -57685,6 +57693,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>26</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>stuffing_error_no</name>
@@ -57704,6 +57713,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>27</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>form_error_no</name>
@@ -57723,6 +57733,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>28</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>CRC_error_no</name>
@@ -57742,6 +57753,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>30</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>bit0_error_no</name>
@@ -57761,6 +57773,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>bit1_error_no</name>
@@ -132521,8 +132534,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO0</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO00 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO0</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO00 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132585,8 +132598,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO1</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO01 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO1</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO01 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132649,8 +132662,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO2</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO02 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO2</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO02 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132713,8 +132726,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO3</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO03 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO3</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO03 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132777,8 +132790,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO4</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO04 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO4</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO04 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132841,8 +132854,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO5</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO05 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO5</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO05 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132905,8 +132918,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO6</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO06 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO6</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO06 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132969,8 +132982,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO7</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO07 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO7</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO07 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133033,8 +133046,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO8</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO08 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO8</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO08 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133102,8 +133115,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO9</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO09 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO9</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO09 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133171,8 +133184,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO10</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO10 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO10</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO10 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133240,8 +133253,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO11</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO11 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO11</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO11 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133309,8 +133322,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO12</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO12 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO12</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO12 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133378,8 +133391,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO13</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO13 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO13</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO13 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133447,8 +133460,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO14</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO14 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO14</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO14 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133511,8 +133524,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO15</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO15 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO15</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO15 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133575,8 +133588,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO16</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO16 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO16</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO16 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133644,8 +133657,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO17</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO17 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO17</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO17 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133713,8 +133726,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO18</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO18 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO18</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO18 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133782,8 +133795,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO19</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO19 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO19</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO19 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133851,8 +133864,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO20</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO20 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO20</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO20 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133915,8 +133928,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO21</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO21 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO21</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO21 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133979,8 +133992,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO22</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO22 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO22</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO22 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134043,8 +134056,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO23</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO23 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO23</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO23 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134107,8 +134120,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO24</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO24 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO24</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO24 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134171,8 +134184,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO25</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO25 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO25</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO25 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134235,8 +134248,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO26</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO26 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO26</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO26 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134299,8 +134312,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO27</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO27 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO27</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO27 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134363,8 +134376,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO28</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO28 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO28</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO28 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134427,8 +134440,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO29</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO29 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO29</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO29 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134491,8 +134504,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO30</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO30 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO30</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO30 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134555,8 +134568,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO31</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO31 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO31</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO31 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134919,6 +134932,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
+                  <name>ALT7_src_SYSTEM_RESET</name>
+                  <description>Select mux mode: ALT7 mux port: SRC_SYSTEM_RESET of instance: SRC</description>
+                  <value>0x7</value>
+                </enumeratedValue>
+                <enumeratedValue>
                   <name>ALT10_gpio8_IO5</name>
                   <description>Select mux mode: ALT10 mux port: GPIO8_IO05 of instance: GPIO8</description>
                   <value>0xA</value>
@@ -134983,6 +135001,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
+                  <name>ALT7_src_EARLY_RESET</name>
+                  <description>Select mux mode: ALT7 mux port: SRC_EARLY_RESET of instance: SRC</description>
+                  <value>0x7</value>
+                </enumeratedValue>
+                <enumeratedValue>
                   <name>ALT10_gpio8_IO6</name>
                   <description>Select mux mode: ALT10 mux port: GPIO8_IO06 of instance: GPIO8</description>
                   <value>0xA</value>
@@ -135045,6 +135068,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT5_gpio_mux2_IO7</name>
                   <description>Select mux mode: ALT5 mux port: GPIO_MUX2_IO07 of instance: GPIO_MUX2</description>
                   <value>0x5</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>ALT7_src_WAKEUPMIX_RESET</name>
+                  <description>Select mux mode: ALT7 mux port: SRC_WAKEUPMIX_RESET of instance: SRC</description>
+                  <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT10_gpio8_IO7</name>
@@ -135257,6 +135285,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT0_semc_DATA16</name>
                   <description>Select mux mode: ALT0 mux port: SEMC_DATA16 of instance: SEMC</description>
                   <value>0</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>ALT1_CCM_ENET_REF_CLK_25</name>
+                  <description>Select mux mode: ALT1 mux port: CCM_ENET_REF_CLK_25 of instance: CCM</description>
+                  <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT2_qtimer3_TIMER1</name>
@@ -135764,8 +135797,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_pit1_TRIGGER0</name>
-                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER0 of instance: PIT1</description>
+                  <name>ALT9_pit1_TRIGGER00</name>
+                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER00 of instance: PIT1</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -135863,8 +135896,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_pit1_TRIGGER1</name>
-                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER1 of instance: PIT1</description>
+                  <name>ALT9_pit1_TRIGGER01</name>
+                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER01 of instance: PIT1</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -135962,8 +135995,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_pit1_TRIGGER2</name>
-                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER2 of instance: PIT1</description>
+                  <name>ALT9_pit1_TRIGGER02</name>
+                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER02 of instance: PIT1</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -136061,8 +136094,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_pit1_TRIGGER3</name>
-                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER3 of instance: PIT1</description>
+                  <name>ALT9_pit1_TRIGGER03</name>
+                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER03 of instance: PIT1</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -136573,11 +136606,6 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT6_XBAR1_INOUT34</name>
                   <description>Select mux mode: ALT6 mux port: XBAR1_INOUT34 of instance: XBAR1</description>
                   <value>0x6</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ALT7_sfa_ipp_do_atx_clk_under_test</name>
-                  <description>Select mux mode: ALT7 mux port: SFA_ipp_do_atx_clk_under_test of instance: sfa</description>
-                  <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT9_qtimer2_TIMER1</name>
@@ -137321,8 +137349,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_video_mux_EXT_DCIC1</name>
-                  <description>Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC1 of instance: VIDEO_MUX</description>
+                  <name>ALT9_MIPI_DSI_DCIC</name>
+                  <description>Select mux mode: ALT9 mux port: MIPI_DSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -137405,8 +137433,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_video_mux_EXT_DCIC2</name>
-                  <description>Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC2 of instance: VIDEO_MUX</description>
+                  <name>ALT9_PCSI_DCIC</name>
+                  <description>Select mux mode: ALT9 mux port: PCSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -138200,8 +138228,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_pit1_TRIGGER0</name>
-                  <description>Select mux mode: ALT1 mux port: PIT1_TRIGGER0 of instance: PIT1</description>
+                  <name>ALT1_PIT1_TRIGGER00</name>
+                  <description>Select mux mode: ALT1 mux port: PIT1_TRIGGER00 of instance: PIT1</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -138317,6 +138345,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT8_flexio2_FLEXIO14</name>
                   <description>Select mux mode: ALT8 mux port: FLEXIO2_D14 of instance: FLEXIO2</description>
                   <value>0x8</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>ALT9_CCM_ENET_REF_CLK_25</name>
+                  <description>Select mux mode: ALT9 mux port: CCM_ENET_REF_CLK_25 of instance: CCM</description>
+                  <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT10_gpio9_IO13</name>
@@ -139530,8 +139563,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_video_mux_EXT_DCIC1</name>
-                  <description>Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC1 of instance: VIDEO_MUX</description>
+                  <name>ALT9_MIPI_DSI_DCIC</name>
+                  <description>Select mux mode: ALT9 mux port: MIPI_DSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -139614,8 +139647,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_video_mux_EXT_DCIC2</name>
-                  <description>Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC2 of instance: VIDEO_MUX</description>
+                  <name>ALT9_PCSI_DCIC</name>
+                  <description>Select mux mode: ALT9 mux port: PCSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -139935,8 +139968,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO0</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO00 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO0</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO00 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140014,8 +140047,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO1</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO01 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO1</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO01 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140093,8 +140126,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO2</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO02 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO2</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO02 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140167,8 +140200,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO3</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO03 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO3</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO03 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140241,8 +140274,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO4</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO04 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO4</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO04 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140315,8 +140348,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO5</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO05 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO5</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO05 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140394,8 +140427,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO6</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO06 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO6</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO06 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140473,8 +140506,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO7</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO07 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO7</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO07 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140552,8 +140585,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO8</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO08 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO8</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO08 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140641,8 +140674,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO9</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO09 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO9</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO09 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140715,8 +140748,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO10</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO10 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO10</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO10 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140789,8 +140822,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO11</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO11 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO11</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO11 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140863,8 +140896,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO12</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO12 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO12</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO12 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140937,8 +140970,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO13</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO13 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO13</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO13 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141011,8 +141044,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO14</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO14 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO14</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO14 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141085,8 +141118,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO15</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO15 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO15</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO15 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141159,8 +141192,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO16</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO16 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO16</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO16 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141243,8 +141276,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO17</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO17 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO17</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO17 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141322,8 +141355,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO18</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO18 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO18</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO18 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141401,8 +141434,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO19</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO19 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO19</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO19 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141480,8 +141513,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO20</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO20 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO20</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO20 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141554,8 +141587,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO21</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO21 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO21</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO21 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141633,8 +141666,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO22</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO22 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO22</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO22 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141717,8 +141750,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO23</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO23 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO23</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO23 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141801,8 +141834,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO24</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO24 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO24</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO24 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141880,8 +141913,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO25</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO25 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO25</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO25 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141959,8 +141992,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO26</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO26 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO26</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO26 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142038,8 +142071,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO27</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO27 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO27</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO27 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142122,8 +142155,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO28</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO28 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO28</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO28 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142211,8 +142244,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO29</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO29 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO29</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO29 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142300,8 +142333,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO30</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO30 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO30</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO30 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142389,8 +142422,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO31</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO31 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO31</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO31 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142478,8 +142511,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO0</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO00 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO0</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO00 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142567,8 +142600,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO1</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO01 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO1</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO01 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142651,8 +142684,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO2</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO02 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO2</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO02 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142664,6 +142697,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT8_EWM_OUT_B</name>
                   <description>Select mux mode: ALT8 mux port: EWM_OUT_B of instance: EWM</description>
                   <value>0x8</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>ALT9_CCM_ENET_REF_CLK_25</name>
+                  <description>Select mux mode: ALT9 mux port: CCM_ENET_REF_CLK_25 of instance: CCM</description>
+                  <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT10_gpio11_IO2</name>
@@ -142715,8 +142753,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit1_TRIGGER3</name>
-                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER3 of instance: PIT1</description>
+                  <name>ALT2_pit1_TRIGGER03</name>
+                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER03 of instance: PIT1</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142730,8 +142768,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO3</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO03 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO3</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO03 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142794,8 +142832,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit1_TRIGGER2</name>
-                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER2 of instance: PIT1</description>
+                  <name>ALT2_pit1_TRIGGER02</name>
+                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER02 of instance: PIT1</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142809,8 +142847,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO4</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO04 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO4</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO04 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142873,8 +142911,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit1_TRIGGER1</name>
-                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER1 of instance: PIT1</description>
+                  <name>ALT2_pit1_TRIGGER01</name>
+                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER01 of instance: PIT1</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142888,8 +142926,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO5</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO05 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO5</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO05 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142962,8 +143000,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO6</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO06 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO6</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO06 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143041,8 +143079,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO7</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO07 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO7</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO07 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143115,8 +143153,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO8</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO08 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO8</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO08 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143189,8 +143227,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO9</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO09 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO9</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO09 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143268,8 +143306,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO10</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO10 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO10</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO10 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143347,8 +143385,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO11</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO11 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO11</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO11 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143431,8 +143469,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO12</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO12 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO12</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO12 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143515,8 +143553,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO13</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO13 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO13</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO13 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143594,8 +143632,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO14</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO14 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO14</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO14 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143668,8 +143706,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_video_mux_EXT_DCIC1</name>
-                  <description>Select mux mode: ALT3 mux port: VIDEO_MUX_EXT_DCIC1 of instance: VIDEO_MUX</description>
+                  <name>ALT3_MIPI_DSI_DCIC</name>
+                  <description>Select mux mode: ALT3 mux port: MIPI_DSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143678,8 +143716,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO15</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO15 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO15</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO15 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143752,18 +143790,18 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_video_mux_EXT_DCIC2</name>
-                  <description>Select mux mode: ALT3 mux port: VIDEO_MUX_EXT_DCIC2 of instance: VIDEO_MUX</description>
+                  <name>ALT3_PCSI_DCIC</name>
+                  <description>Select mux mode: ALT3 mux port: PCSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT4_pit1_TRIGGER0</name>
-                  <description>Select mux mode: ALT4 mux port: PIT1_TRIGGER0 of instance: PIT1</description>
+                  <name>ALT4_pit1_TRIGGER00</name>
+                  <description>Select mux mode: ALT4 mux port: PIT1_TRIGGER00 of instance: PIT1</description>
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO16</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO16 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO16</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO16 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -174682,10 +174720,6 @@ SPDX-License-Identifier: BSD-3-Clause
       <interrupt>
         <name>GPIO6_Combined_0_15</name>
         <value>61</value>
-      </interrupt>
-      <interrupt>
-        <name>GPIO6_Combined_16_31</name>
-        <value>62</value>
       </interrupt>
     </peripheral>
     <peripheral derivedFrom="GPIO1">
@@ -337145,1806 +337179,6 @@ SPDX-License-Identifier: BSD-3-Clause
       </registers>
     </peripheral>
     <peripheral>
-      <name>DSI_HOST</name>
-      <description>DSI HOST</description>
-      <groupName>DSI_HOST</groupName>
-      <baseAddress>0x4080C000</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x34</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <interrupt>
-        <name>MIPI_DSI</name>
-        <value>59</value>
-      </interrupt>
-      <registers>
-        <register>
-          <name>CFG_NUM_LANES</name>
-          <description>Configure Number of Lanes</description>
-          <addressOffset>0</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>NUM_LANES</name>
-              <description>Number of active lanes.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>ONE_LANE</name>
-                  <description>1 lane</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>TWO_LANES</name>
-                  <description>2 lanes</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_NONCONTINUOUS_CLK</name>
-          <description>Configure Noncontinuous Clock</description>
-          <addressOffset>0x4</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>CLK_MODE</name>
-              <description>Clock Mode</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>CONTINUOUS</name>
-                  <description>Continuous high speed clock</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>NON_CONTINUOUS</name>
-                  <description>Non-Continuous high speed clock</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_T_PRE</name>
-          <description>Configure TCLK-PRE DPHY</description>
-          <addressOffset>0x8</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>NUM_PERIODS</name>
-              <description>Number of Periods</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_T_POST</name>
-          <description>Configure TCLK Wait</description>
-          <addressOffset>0xC</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>NUM_PERIODS</name>
-              <description>Number of Periods</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_TX_GAP</name>
-          <description>Configure Transmit Gap</description>
-          <addressOffset>0x10</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>NUM_PERIODS</name>
-              <description>Number of Periods</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_AUTOINSERT_EOTP</name>
-          <description>Configure Auto Insert EoTp</description>
-          <addressOffset>0x14</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>AUTOINSERT</name>
-              <description>Auto Insert</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>NOT_AUTO</name>
-                  <description>EoTp is not automatically inserted</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>AUTO</name>
-                  <description>EoTp is automatically inserted</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_EXTRA_CMDS_AFTER_EOTP</name>
-          <description>Configure Extra Packets after EOTP</description>
-          <addressOffset>0x18</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>EXTRA_EOTP</name>
-              <description>Extra EOTP</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_HTX_TO_COUNT</name>
-          <description>Configure HTX Timeout Count</description>
-          <addressOffset>0x1C</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>COUNT</name>
-              <description>Count</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>24</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_LRX_H_TO_COUNT</name>
-          <description>Configure Low-Power Receive Timeout Count</description>
-          <addressOffset>0x20</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>COUNT</name>
-              <description>Count</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>24</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_BTA_H_TO_COUNT</name>
-          <description>Configure BTA_H Timeout Count</description>
-          <addressOffset>0x24</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>COUNT</name>
-              <description>Count</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>24</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_TWAKEUP</name>
-          <description>Configure Twakeup</description>
-          <addressOffset>0x28</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>NUM_PERIODS</name>
-              <description>Number of Periods</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>19</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_STATUS_OUT</name>
-          <description>Configure Status Out</description>
-          <addressOffset>0x2C</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>Status</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>32</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>RX_ERROR_STATUS</name>
-          <description>Receive Error Status</description>
-          <addressOffset>0x30</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>Status</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>11</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-      </registers>
-    </peripheral>
-    <peripheral>
-      <name>DSI_HOST_DPI_INTFC</name>
-      <description>DSI Host DPI Interface</description>
-      <groupName>DSI_HOST_DPI_INTFC</groupName>
-      <baseAddress>0x4080C200</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x40</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <registers>
-        <register>
-          <name>PIXEL_PAYLOAD_SIZE</name>
-          <description>Pixel Payload Size</description>
-          <addressOffset>0</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>PAYLOAD_SIZE</name>
-              <description>Payload Size (in pixels).</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>16</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PIXEL_FIFO_SEND_LEVEL</name>
-          <description>Pixel FIFO Send Level</description>
-          <addressOffset>0x4</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>FIFO_SEND_LEVEL</name>
-              <description>FIFO Send Level</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>16</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>INTERFACE_COLOR_CODING</name>
-          <description>Interface Color Coding</description>
-          <addressOffset>0x8</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>RGB_CONFIG</name>
-              <description>RGB Bit Configuration.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>3</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>CFG1_16b</name>
-                  <description>16-bit Configuration 1</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>CFG2_16b</name>
-                  <description>16-bit Configuration 2</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>CFG3_16b</name>
-                  <description>16-bit Configuration 3</description>
-                  <value>0x2</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>CFG1_18b</name>
-                  <description>18-bit Configuration 1</description>
-                  <value>0x3</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>CFG2_18b</name>
-                  <description>18-bit Configuration 2</description>
-                  <value>0x4</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>CFG_24b</name>
-                  <description>24-bit</description>
-                  <value>0x5</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PIXEL_FORMAT</name>
-          <description>Pixel Format</description>
-          <addressOffset>0xC</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>PIXEL_FORMAT</name>
-              <description>Pixel Format</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>PKT_16b</name>
-                  <description>16 bit</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>PKT_18b</name>
-                  <description>18 bit</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>PKT_18b_LOOSELY</name>
-                  <description>18 bit loosely packed</description>
-                  <value>0x2</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>PKT_24b</name>
-                  <description>24 bit</description>
-                  <value>0x3</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>VSYNC_POLARITY</name>
-          <description>Vertical Sync Polarity</description>
-          <addressOffset>0x10</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>VSYNC_POLARITY</name>
-              <description>VSYNC Polarity</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>ACTIVE_LOW</name>
-                  <description>Active low</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ACTIVE_HIGH</name>
-                  <description>Active high</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>HSYNC_POLARITY</name>
-          <description>Horizontal Polarity</description>
-          <addressOffset>0x14</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>HSYNC_POLARITY</name>
-              <description>HSYNC Polarity</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>ACTIVE_LOW</name>
-                  <description>Active low</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ACTIVE_HIGH</name>
-                  <description>Active high</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>VIDEO_MODE</name>
-          <description>Video Mode</description>
-          <addressOffset>0x18</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>VIDEO_MODE</name>
-              <description>Video Mode</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>NON_BURST_W_SYNC_PULSES</name>
-                  <description>Non-Burst mode with Sync Pulses</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>NON_BURST_W_SYNC_EVENTS</name>
-                  <description>Non-Burst mode with Sync Events</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>BURST</name>
-                  <description>Burst mode</description>
-                  <value>0x2</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>HFP</name>
-          <description>Horizontal Front Porch</description>
-          <addressOffset>0x1C</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>PAYLOAD_SIZE</name>
-              <description>Payload Size</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>16</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>HBP</name>
-          <description>Vertical Front Porch</description>
-          <addressOffset>0x20</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>PAYLOAD_SIZE</name>
-              <description>Payload Size</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>16</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>HSA</name>
-          <description>Horizontal SYNC Blanking Packet Size</description>
-          <addressOffset>0x24</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>PAYLOAD_SIZE</name>
-              <description>Payload Size</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>16</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>ENABLE_MULT_PKTS</name>
-          <description>Enable Multiple Packets</description>
-          <addressOffset>0x28</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>ENABLE_MULT_PKTS</name>
-              <description>Enable Multiple Packets</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Video Line is sent in a single packet</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>Video Line is sent in two packets</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>VBP</name>
-          <description>Vertical Back Porch</description>
-          <addressOffset>0x2C</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>NUM_LINES</name>
-              <description>Number of Lines</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>VFP</name>
-          <description>Vertical Front Porch</description>
-          <addressOffset>0x30</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>NUM_LINES</name>
-              <description>Number of lines</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>BLLP_MODE</name>
-          <description>BLLP Mode</description>
-          <addressOffset>0x34</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>LP</name>
-              <description>Low Power mode when possible.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Blanking packets are sent during BLLP periods</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>LP mode is used for BLLP periods</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>USE_NULL_PKT_BLLP</name>
-          <description>Use Null Packet BLLP</description>
-          <addressOffset>0x38</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>NULL</name>
-              <description>Null</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Blanking packet used in bllp region 1</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>Null packet used in bllp region</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>VACTIVE</name>
-          <description>Vertical Active</description>
-          <addressOffset>0x3C</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>NUM_LINES</name>
-              <description>Number of lines</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>14</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-      </registers>
-    </peripheral>
-    <peripheral>
-      <name>DSI_HOST_APB_PKT_IF</name>
-      <description>DSI HOST APB PKT Interface</description>
-      <groupName>DSI_HOST_APB_PKT_IF</groupName>
-      <baseAddress>0x4080C280</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x30</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <registers>
-        <register>
-          <name>TX_PAYLOAD</name>
-          <description>Transmit Payload Data Write</description>
-          <addressOffset>0</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>PAYLOAD</name>
-              <description>Payload</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>32</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PKT_CONTROL</name>
-          <description>Packet Control</description>
-          <addressOffset>0x4</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>CTRL</name>
-              <description>Control</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>27</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>SEND_PACKET</name>
-          <description>Send Packet</description>
-          <addressOffset>0x8</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>TX_SEND</name>
-              <description>Transmit send packet</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Packet not sent</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>Packet is sent</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PKT_STATUS</name>
-          <description>Packet Status</description>
-          <addressOffset>0xC</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>Status</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>9</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PKT_FIFO_WR_LEVEL</name>
-          <description>Packet FIFO Write Level</description>
-          <addressOffset>0x10</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>WR</name>
-              <description>Write level</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>16</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PKT_FIFO_RD_LEVEL</name>
-          <description>Packet FIFO Read Level</description>
-          <addressOffset>0x14</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>RD</name>
-              <description>Read level</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>16</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PKT_RX_PAYLOAD</name>
-          <description>Packet Receive Payload</description>
-          <addressOffset>0x18</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>PAYLOAD</name>
-              <description>Payload</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>32</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PKT_RX_PKT_HEADER</name>
-          <description>Packet Receive Packet Header</description>
-          <addressOffset>0x1C</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>HEADER</name>
-              <description>Header</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>24</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>IRQ_STATUS</name>
-          <description>Interrupt Status</description>
-          <addressOffset>0x20</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>Status</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>32</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>IRQ_STATUS2</name>
-          <description>Interrupt Status 2</description>
-          <addressOffset>0x24</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS2</name>
-              <description>Status 2</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>3</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>IRQ_MASK</name>
-          <description>Interrupt Mask</description>
-          <addressOffset>0x28</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>MASK</name>
-              <description>IRQ Mask</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>32</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>IRQ_MASK2</name>
-          <description>Interrupt Mask 2</description>
-          <addressOffset>0x2C</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>MASK2</name>
-              <description>IRQ Mask 2</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>3</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-      </registers>
-    </peripheral>
-    <peripheral>
-      <name>DSI_HOST_DPHY_INTFC</name>
-      <description>DSI HOST DPHY INTFC</description>
-      <groupName>DSI_HOST_NXP_FDSOI28_DPHY_INTFC</groupName>
-      <baseAddress>0x4080C300</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x48</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <registers>
-        <register>
-          <name>PD_TX</name>
-          <description>Powerdown Transmit</description>
-          <addressOffset>0</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0x1</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>PD_TX</name>
-              <description>Power Down Transmit</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Power Up</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>Power Down</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>M_PRG_HS_PREPARE</name>
-          <description>M Program High Speed Prepare</description>
-          <addressOffset>0x4</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>M_PRG_HS_PREPARE</name>
-              <description>DPHY m_PRG_HS_PREPARE input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>MC_PRG_HS_PREPARE</name>
-          <description>MC Program High Speed Prepare</description>
-          <addressOffset>0x8</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>MC_PRG_HS_PREPARE</name>
-              <description>DPHY mc_PRG_HS_PREPARE input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>M_PRG_HS_ZERO</name>
-          <description>M Program High Speed Zero</description>
-          <addressOffset>0xC</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>M_PRG_HS_ZERO</name>
-              <description>DPHY m_PRG_HS_ZERO input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>5</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>MC_PRG_HS_ZERO</name>
-          <description>MC Program High Speed Zero</description>
-          <addressOffset>0x10</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>MC_PRG_HS_ZERO</name>
-              <description>DPHY mc_PRG_HS_ZERO input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>6</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>M_PRG_HS_TRAIL</name>
-          <description>M Program High Speed Trail</description>
-          <addressOffset>0x14</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>M_PRG_HS_TRAIL</name>
-              <description>DPHY m_PRG_HS_TRAIL input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>MC_PRG_HS_TRAIL</name>
-          <description>MC Program High Speed Trail</description>
-          <addressOffset>0x18</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>MC_PRG_HS_TRAIL</name>
-              <description>DPHY mc_PRG_HS_TRAIL input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PD_PLL</name>
-          <description>Powerdown PLL</description>
-          <addressOffset>0x1C</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0x1</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>PD_PLL</name>
-              <description>Powerdown signal</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DISABLE</name>
-                  <description>Power up PLL</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ENABLE</name>
-                  <description>Power down PLL</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>TST</name>
-          <description>Test</description>
-          <addressOffset>0x20</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0x25</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>TST</name>
-              <description>Test</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>6</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CN</name>
-          <description>Control N Divider</description>
-          <addressOffset>0x24</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>CN</name>
-              <description>Control N Divider</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>5</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CM</name>
-          <description>Control M Divider</description>
-          <addressOffset>0x28</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>CM</name>
-              <description>Control M divider</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CO</name>
-          <description>Control Divider</description>
-          <addressOffset>0x2C</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>CO</name>
-              <description>Control O divider</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>DIVIDE_BY_1</name>
-                  <description>Divide by 1</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>DIVIDE_BY_2</name>
-                  <description>Divide by 2</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>DIVIDE_BY_4</name>
-                  <description>Divide by 4</description>
-                  <value>0x2</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>DIVIDE_BY_8</name>
-                  <description>Divide by 8</description>
-                  <value>0x3</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>LOCK</name>
-          <description>Lock</description>
-          <addressOffset>0x30</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>LOCK</name>
-              <description>Lock Detect Output</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-only</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>NOT_LOCKED</name>
-                  <description>PLL not locked</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>LOCKED</name>
-                  <description>PLL has achieved frequency lock</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>LOCK_BYP</name>
-          <description>Lock BYP</description>
-          <addressOffset>0x34</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>LOCK_BYP</name>
-              <description>DPHY LOCK_BYP input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>GATE</name>
-                  <description>PLL LOCK signal will gate TxByteClkHS clock</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>NOGATE</name>
-                  <description>PLL LOCK signal will not gate TxByteClkHS clock, CIL based counter will be used to gate the TxByteClkHS</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>TX_RCAL</name>
-          <description>TX_RCAL</description>
-          <addressOffset>0x38</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>TX_RCAL</name>
-              <description>TX_RCAL</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>HIGHER_BY_20_PERCENT</name>
-                  <description>20% higher than mid-range. Highest impedance setting</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>DEFAULT</name>
-                  <description>Mid-range impedance setting (default)</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>LOWER_BY_15_PERCENT</name>
-                  <description>15% lower than mid-range</description>
-                  <value>0x2</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>LOWER_BY_25_PERCENT</name>
-                  <description>25% lower than mid-range. Lowest impedance setting</description>
-                  <value>0x3</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>AUTO_PD_EN</name>
-          <description>AUTO_PD_EN</description>
-          <addressOffset>0x3C</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>AUTO_PD_EN</name>
-              <description>DPHY AUTO_PD_EN input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>PWR_UP</name>
-                  <description>Inactive lanes are powered up and driving LP11</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>PWR_DWN</name>
-                  <description>inactive lanes are powered down</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>RXLPRP</name>
-          <description>RXLPRP</description>
-          <addressOffset>0x40</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>RXLPRP</name>
-              <description>DPHY RXLPRP input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>RXCDRP</name>
-          <description>RXCDRP</description>
-          <addressOffset>0x44</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>RXCDRP</name>
-              <description>DPHY RXCDRP input</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>VOLTAGE_344_mV</name>
-                  <description>344mV</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>DEFAULT_VOLTAGE_325_mV</name>
-                  <description>325mV (Default)</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>VOLTAGE_307_mV</name>
-                  <description>307mV</description>
-                  <value>0x2</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-      </registers>
-    </peripheral>
-    <peripheral>
-      <name>MIPI_CSI2RX</name>
-      <description>no description available</description>
-      <groupName>MIPI_CSI2RX</groupName>
-      <baseAddress>0x40810000</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x134</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <interrupt>
-        <name>MIPI_CSI</name>
-        <value>58</value>
-      </interrupt>
-      <registers>
-        <register>
-          <name>CFG_NUM_LANES</name>
-          <description>Lane Configuration Register</description>
-          <addressOffset>0x100</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>CFG_NUM_LANES</name>
-              <description>This field is used to set the number of active lanes for receiving data.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
-                <enumeratedValue>
-                  <name>ONE_LANE</name>
-                  <description>1 Lane</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>TWO_LANE</name>
-                  <description>2 Lane</description>
-                  <value>0x1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_DISABLE_DATA_LANES</name>
-          <description>Disable Data Lane Register</description>
-          <addressOffset>0x104</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0xF</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>CFG_DISABLE_DATA_LANES</name>
-              <description>Used to disable data lanes.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>BIT_ERR</name>
-          <description>ECC and CRC Error Status Register</description>
-          <addressOffset>0x108</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>BIT_ERR</name>
-              <description>This field shows the error status of ECC and CRC</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>10</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>IRQ_STATUS</name>
-          <description>IRQ Status Register</description>
-          <addressOffset>0x10C</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>IRQ_STATUS</name>
-              <description>This field shows the IRQ status</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>9</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>IRQ_MASK</name>
-          <description>IRQ Mask Setting Register</description>
-          <addressOffset>0x110</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>IRQ_MASK</name>
-              <description>This field shows the IRQ Mask setting</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>9</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>ULPS_STATUS</name>
-          <description>Ultra Low Power State (ULPS) Status Register</description>
-          <addressOffset>0x114</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>This field shows the status of Rx D-PHY ULPS state</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>10</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PPI_ERRSOT_HS</name>
-          <description>ERRSotHS Status Register</description>
-          <addressOffset>0x118</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>This field indicates PPI ErrSotHS captured status from D-PHY</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PPI_ERRSOTSYNC_HS</name>
-          <description>ErrSotSync HS Status Register</description>
-          <addressOffset>0x11C</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>This field indicates PPI ErrSotSync_HS captured status from D-PHY</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PPI_ERRESC</name>
-          <description>ErrEsc Status Register</description>
-          <addressOffset>0x120</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>This field indicates PPI ErrEsc captured status from D-PHY</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PPI_ERRSYNCESC</name>
-          <description>ErrSyncEsc Status Register</description>
-          <addressOffset>0x124</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>This field indicates PPI ErrSyncEsc captured status from D-PHY</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>PPI_ERRCONTROL</name>
-          <description>ErrControl Status Register</description>
-          <addressOffset>0x128</addressOffset>
-          <size>32</size>
-          <access>read-only</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>STATUS</name>
-              <description>This field indicates PPI ErrControl captured status from D-PHY</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_DISABLE_PAYLOAD_0</name>
-          <description>Disable Payload 0 Register</description>
-          <addressOffset>0x12C</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>DIS_PAYLOAD_NULL</name>
-              <description>Null</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_BLANK</name>
-              <description>Blank</description>
-              <bitOffset>1</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_EMBEDDED</name>
-              <description>Embedded</description>
-              <bitOffset>2</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_YUV420</name>
-              <description>Legacy YUV 420 8 bit</description>
-              <bitOffset>10</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_YUV422_8BIT</name>
-              <description>YUV422 8 bit</description>
-              <bitOffset>14</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_RGB444</name>
-              <description>RGB444</description>
-              <bitOffset>16</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_RGB555</name>
-              <description>RGB555</description>
-              <bitOffset>17</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_RGB565</name>
-              <description>RGB565</description>
-              <bitOffset>18</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_RGB666</name>
-              <description>RGB666</description>
-              <bitOffset>19</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_RGB888</name>
-              <description>RGB888</description>
-              <bitOffset>20</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <name>CFG_DISABLE_PAYLOAD_1</name>
-          <description>Disable Payload 1 Register</description>
-          <addressOffset>0x130</addressOffset>
-          <size>32</size>
-          <access>read-write</access>
-          <resetValue>0</resetValue>
-          <resetMask>0xFFFFFFFF</resetMask>
-          <fields>
-            <field>
-              <name>DIS_PAYLOAD_UDEF_30</name>
-              <description>User defined type 0x31</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_UDEF_31</name>
-              <description>User defined type 0x32</description>
-              <bitOffset>1</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_UDEF_32</name>
-              <description>User defined type 0x33</description>
-              <bitOffset>2</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_UDEF_33</name>
-              <description>User defined type 0x34</description>
-              <bitOffset>3</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_UDEF_34</name>
-              <description>User defined type 0x35</description>
-              <bitOffset>4</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_UDEF_35</name>
-              <description>User defined type 0x35</description>
-              <bitOffset>5</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_UDEF_36</name>
-              <description>User defined type 0x36</description>
-              <bitOffset>6</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_UDEF_37</name>
-              <description>User defined type 0x37</description>
-              <bitOffset>7</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>DIS_PAYLOAD_UNSUPPORTED</name>
-              <description>Unsupported Data Types</description>
-              <bitOffset>16</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-      </registers>
-    </peripheral>
-    <peripheral>
       <name>VIDEO_MUX</name>
       <description>VIDEO_MUX</description>
       <groupName>VIDEO_MUX</groupName>
@@ -348281,8 +346515,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT1_mic_CLK</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_CLK of instance: MIC</description>
+                  <name>ALT1_PDM_CLK</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_CLK of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348291,8 +346525,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO0</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO00 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO0</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO00 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348345,8 +346579,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT1_mic_BITSTREAM0</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_BITSTREAM0 of instance: MIC</description>
+                  <name>ALT1_PDM_DATA0</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_DATA0 of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348355,8 +346589,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO1</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO01 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO1</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO01 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348424,8 +346658,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO2</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO02 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO2</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO02 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348488,8 +346722,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO3</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO03 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO3</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO03 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348547,8 +346781,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO4</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO04 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO4</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO04 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348606,13 +346840,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO5</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO05 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO5</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO05 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_nmi_glue_NMI</name>
-                  <description>Select mux mode: ALT7 mux port: NMI_GLUE_NMI of instance: nmi_glue</description>
+                  <name>ALT7_NMI</name>
+                  <description>Select mux mode: ALT7 mux port: NMI of instance: nmi_glue</description>
                   <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348670,13 +346904,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO6</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO06 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO6</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO06 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_pit2_TRIGGER3</name>
-                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER3 of instance: PIT2</description>
+                  <name>ALT7_pit2_TRIGGER03</name>
+                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER03 of instance: PIT2</description>
                   <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348739,13 +346973,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO7</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO07 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO7</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO07 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_pit2_TRIGGER2</name>
-                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER2 of instance: PIT2</description>
+                  <name>ALT7_pit2_TRIGGER02</name>
+                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER02 of instance: PIT2</description>
                   <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348798,18 +347032,18 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT3_mic_CLK</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_CLK of instance: MIC</description>
+                  <name>ALT3_PDM_CLK</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_CLK of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO8</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO08 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO8</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO08 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_pit2_TRIGGER1</name>
-                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER1 of instance: PIT2</description>
+                  <name>ALT7_pit2_TRIGGER01</name>
+                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER01 of instance: PIT2</description>
                   <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348862,18 +347096,18 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT2_pit2_TRIGGER0</name>
-                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER0 of instance: PIT2</description>
+                  <name>ALT2_pit2_TRIGGER00</name>
+                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER00 of instance: PIT2</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_mic_BITSTREAM0</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_BITSTREAM0 of instance: MIC</description>
+                  <name>ALT3_PDM_DATA0</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_DATA0 of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO9</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO09 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO9</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO09 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348921,8 +347155,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TRSTB</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TRSTB of instance: JTAG_MUX</description>
+                  <name>ALT0_jtag_TRSTB</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TRSTB of instance: JTAG_MUX</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348931,13 +347165,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_mic_BITSTREAM1</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_BITSTREAM1 of instance: MIC</description>
+                  <name>ALT3_PDM_DATA1</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_DATA1 of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO10</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO10 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO10</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO10 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -348990,8 +347224,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TDO</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TDO of instance: JTAG_MUX</description>
+                  <name>ALT0_jtag_TDO</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TDO of instance: JTAG_MUX</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -349000,13 +347234,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_mic_BITSTREAM2</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_BITSTREAM2 of instance: MIC</description>
+                  <name>ALT3_PDM_DATA2</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_DATA2 of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO11</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO11 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO11</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO11 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -349064,23 +347298,23 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TDI</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TDI of instance: JTAG_MUX</description>
+                  <name>ALT0_jtag_TDI</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TDI of instance: JTAG_MUX</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_pit2_TRIGGER0</name>
-                  <description>Select mux mode: ALT1 mux port: PIT2_TRIGGER0 of instance: PIT2</description>
+                  <name>ALT1_pit2_TRIGGER00</name>
+                  <description>Select mux mode: ALT1 mux port: PIT2_TRIGGER00 of instance: PIT2</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_mic_BITSTREAM3</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_BITSTREAM3 of instance: MIC</description>
+                  <name>ALT3_PDM_DATA3</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_DATA3 of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO12</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO12 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO12</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO12 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -349133,23 +347367,23 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_MOD</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_MOD of instance: JTAG_MUX</description>
+                  <name>ALT0_jtag_MOD</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_MOD of instance: JTAG_MUX</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_mic_BITSTREAM1</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_BITSTREAM1 of instance: MIC</description>
+                  <name>ALT1_PDM_DATA1</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_DATA1 of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit2_TRIGGER1</name>
-                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER1 of instance: PIT2</description>
+                  <name>ALT2_pit2_TRIGGER01</name>
+                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER01 of instance: PIT2</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO13</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO13 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO13</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO13 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -349202,23 +347436,23 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TCK</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TCK of instance: JTAG_MUX/SWD_CLK</description>
+                  <name>ALT0_jtag_TCK</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TCK of instance: JTAG_MUX/SWD_CLK</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_mic_BITSTREAM2</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_BITSTREAM2 of instance: MIC</description>
+                  <name>ALT1_PDM_DATA2</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_DATA2 of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit2_TRIGGER2</name>
-                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER2 of instance: PIT2</description>
+                  <name>ALT2_pit2_TRIGGER02</name>
+                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER02 of instance: PIT2</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO14</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO14 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO14</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO14 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -349271,23 +347505,23 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TMS</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TMS of instance: JTAG_MUX/SWD_DIO</description>
+                  <name>ALT0_jtag_TMS</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TMS of instance: JTAG_MUX/SWD_DIO</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_mic_BITSTREAM3</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_BITSTREAM3 of instance: MIC</description>
+                  <name>ALT1_PDM_DATA3</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_DATA3 of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit2_TRIGGER3</name>
-                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER3 of instance: PIT2</description>
+                  <name>ALT2_pit2_TRIGGER03</name>
+                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER03 of instance: PIT2</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO15</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO15 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO15</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO15 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -352119,7 +350353,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_0</name>
-          <description>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_0 DAISY Register</description>
+          <description>PDM_DATA0 DAISY Register</description>
           <addressOffset>0xB4</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -352149,7 +350383,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_1</name>
-          <description>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_1 DAISY Register</description>
+          <description>PDM_DATA1 DAISY Register</description>
           <addressOffset>0xB8</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -352179,7 +350413,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_2</name>
-          <description>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_2 DAISY Register</description>
+          <description>PDM_DATA2 DAISY Register</description>
           <addressOffset>0xBC</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -352209,7 +350443,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_3</name>
-          <description>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_3 DAISY Register</description>
+          <description>PDM_DATA3 DAISY Register</description>
           <addressOffset>0xC0</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -377257,8 +375491,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_nmi_glue_NMI</name>
-                  <description>Select mux mode: ALT7 mux port: NMI_GLUE_NMI of instance: NMI_GLUE</description>
+                  <name>ALT7_NMI</name>
+                  <description>Select mux mode: ALT7 mux port: NMI of instance: NMI_GLUE</description>
                   <value>0x7</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -377301,8 +375535,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_snvs_lp_PMIC_ON_REQ</name>
-                  <description>Select mux mode: ALT0 mux port: SNVS_LP_PMIC_ON_REQ of instance: SNVS_LP</description>
+                  <name>ALT0_PMIC_ON_REQ</name>
+                  <description>Select mux mode: ALT0 mux port: PMIC_ON_REQ of instance: SNVS_LP</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -377350,8 +375584,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_ccm_PMIC_VSTBY_REQ</name>
-                  <description>Select mux mode: ALT0 mux port: CCM_PMIC_VSTBY_REQ of instance: CCM</description>
+                  <name>ALT0_PMIC_VSTBY_REQ</name>
+                  <description>Select mux mode: ALT0 mux port: PMIC_VSTBY_REQ of instance: CCM</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -541810,23 +540044,11 @@ SPDX-License-Identifier: BSD-3-Clause
         <value>55</value>
       </interrupt>
       <interrupt>
-        <name>MIPI_CSI</name>
-        <value>58</value>
-      </interrupt>
-      <interrupt>
-        <name>MIPI_DSI</name>
-        <value>59</value>
-      </interrupt>
-      <interrupt>
-        <name>GPU2D</name>
-        <value>60</value>
-      </interrupt>
-      <interrupt>
         <name>GPIO6_Combined_0_15</name>
         <value>61</value>
       </interrupt>
       <interrupt>
-        <name>GPIO6_Combined_16_31</name>
+        <name>Reserved78</name>
         <value>62</value>
       </interrupt>
       <interrupt>
@@ -541918,7 +540140,7 @@ SPDX-License-Identifier: BSD-3-Clause
         <value>86</value>
       </interrupt>
       <interrupt>
-        <name>LPSR_LP0_BROWNOUT</name>
+        <name>Reserved103</name>
         <value>87</value>
       </interrupt>
       <interrupt>

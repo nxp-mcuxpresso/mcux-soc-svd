@@ -3,7 +3,7 @@
   <vendor>nxp.com</vendor>
   <name>MIMXRT1152</name>
   <version>1.0</version>
-  <description>MIMXRT1152AHM6B,MIMXRT1152AVM6B,MIMXRT1152DHM8B,MIMXRT1152DVM8B,MIMXRT1152XHM8B,MIMXRT1152XVM8B</description>
+  <description>MIMXRT1152AHM6B,MIMXRT1152AVM6B,MIMXRT1152CHM8B,MIMXRT1152CVM8B,MIMXRT1152DHM8B,MIMXRT1152DVM8B,MIMXRT1152XHM8B,MIMXRT1152XVM8B</description>
   <licenseText>
 Copyright 2016-2026 NXP
 SPDX-License-Identifier: BSD-3-Clause
@@ -57414,6 +57414,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>8</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>RXERRCNT_LT_96</name>
@@ -57433,6 +57434,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>9</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>TXERRCNT_LT_96</name>
@@ -57452,6 +57454,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>10</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>stuffing_error_no</name>
@@ -57471,6 +57474,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>11</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>form_error_no</name>
@@ -57490,6 +57494,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>12</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>CRC_error_no</name>
@@ -57509,6 +57514,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>13</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ACK_error_no</name>
@@ -57528,6 +57534,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>14</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>bit0_error_no</name>
@@ -57547,6 +57554,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>15</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>bit1_error_no</name>
@@ -57685,6 +57693,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>26</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>stuffing_error_no</name>
@@ -57704,6 +57713,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>27</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>form_error_no</name>
@@ -57723,6 +57733,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>28</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>CRC_error_no</name>
@@ -57742,6 +57753,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>30</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>bit0_error_no</name>
@@ -57761,6 +57773,7 @@ SPDX-License-Identifier: BSD-3-Clause
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
+              <readAction>clear</readAction>
               <enumeratedValues>
                 <enumeratedValue>
                   <name>bit1_error_no</name>
@@ -132521,8 +132534,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO0</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO00 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO0</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO00 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132585,8 +132598,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO1</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO01 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO1</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO01 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132649,8 +132662,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO2</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO02 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO2</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO02 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132713,8 +132726,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO3</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO03 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO3</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO03 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132777,8 +132790,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO4</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO04 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO4</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO04 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132841,8 +132854,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO5</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO05 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO5</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO05 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132905,8 +132918,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO6</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO06 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO6</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO06 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132969,8 +132982,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO7</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO07 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO7</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO07 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133033,8 +133046,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO8</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO08 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO8</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO08 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133102,8 +133115,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO9</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO09 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO9</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO09 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133171,8 +133184,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO10</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO10 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO10</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO10 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133240,8 +133253,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO11</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO11 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO11</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO11 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133309,8 +133322,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO12</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO12 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO12</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO12 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133378,8 +133391,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO13</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO13 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO13</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO13 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133447,8 +133460,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO14</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO14 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO14</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO14 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133511,8 +133524,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO15</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO15 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO15</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO15 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133575,8 +133588,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO16</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO16 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO16</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO16 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133644,8 +133657,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO17</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO17 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO17</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO17 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133713,8 +133726,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO18</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO18 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO18</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO18 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133782,8 +133795,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO19</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO19 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO19</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO19 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133851,8 +133864,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO20</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO20 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO20</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO20 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133915,8 +133928,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO21</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO21 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO21</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO21 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133979,8 +133992,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO22</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO22 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO22</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO22 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134043,8 +134056,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO23</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO23 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO23</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO23 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134107,8 +134120,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO24</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO24 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO24</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO24 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134171,8 +134184,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO25</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO25 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO25</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO25 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134235,8 +134248,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO26</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO26 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO26</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO26 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134299,8 +134312,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO27</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO27 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO27</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO27 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134363,8 +134376,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO28</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO28 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO28</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO28 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134427,8 +134440,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO29</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO29 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO29</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO29 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134491,8 +134504,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO30</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO30 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO30</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO30 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134555,8 +134568,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux1_IO31</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX1_IO31 of instance: GPIO_MUX1</description>
+                  <name>ALT5_GPIO1_IO31</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO1_IO31 of instance: GPIO1</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134919,6 +134932,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
+                  <name>ALT7_src_SYSTEM_RESET</name>
+                  <description>Select mux mode: ALT7 mux port: SRC_SYSTEM_RESET of instance: SRC</description>
+                  <value>0x7</value>
+                </enumeratedValue>
+                <enumeratedValue>
                   <name>ALT10_gpio8_IO5</name>
                   <description>Select mux mode: ALT10 mux port: GPIO8_IO05 of instance: GPIO8</description>
                   <value>0xA</value>
@@ -134983,6 +135001,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
+                  <name>ALT7_src_EARLY_RESET</name>
+                  <description>Select mux mode: ALT7 mux port: SRC_EARLY_RESET of instance: SRC</description>
+                  <value>0x7</value>
+                </enumeratedValue>
+                <enumeratedValue>
                   <name>ALT10_gpio8_IO6</name>
                   <description>Select mux mode: ALT10 mux port: GPIO8_IO06 of instance: GPIO8</description>
                   <value>0xA</value>
@@ -135045,6 +135068,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT5_gpio_mux2_IO7</name>
                   <description>Select mux mode: ALT5 mux port: GPIO_MUX2_IO07 of instance: GPIO_MUX2</description>
                   <value>0x5</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>ALT7_src_WAKEUPMIX_RESET</name>
+                  <description>Select mux mode: ALT7 mux port: SRC_WAKEUPMIX_RESET of instance: SRC</description>
+                  <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT10_gpio8_IO7</name>
@@ -135257,6 +135285,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT0_semc_DATA16</name>
                   <description>Select mux mode: ALT0 mux port: SEMC_DATA16 of instance: SEMC</description>
                   <value>0</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>ALT1_CCM_ENET_REF_CLK_25</name>
+                  <description>Select mux mode: ALT1 mux port: CCM_ENET_REF_CLK_25 of instance: CCM</description>
+                  <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT2_qtimer3_TIMER1</name>
@@ -135764,8 +135797,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_pit1_TRIGGER0</name>
-                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER0 of instance: PIT1</description>
+                  <name>ALT9_pit1_TRIGGER00</name>
+                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER00 of instance: PIT1</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -135863,8 +135896,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_pit1_TRIGGER1</name>
-                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER1 of instance: PIT1</description>
+                  <name>ALT9_pit1_TRIGGER01</name>
+                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER01 of instance: PIT1</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -135962,8 +135995,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_pit1_TRIGGER2</name>
-                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER2 of instance: PIT1</description>
+                  <name>ALT9_pit1_TRIGGER02</name>
+                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER02 of instance: PIT1</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -136061,8 +136094,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_pit1_TRIGGER3</name>
-                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER3 of instance: PIT1</description>
+                  <name>ALT9_pit1_TRIGGER03</name>
+                  <description>Select mux mode: ALT9 mux port: PIT1_TRIGGER03 of instance: PIT1</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -136573,11 +136606,6 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT6_XBAR1_INOUT34</name>
                   <description>Select mux mode: ALT6 mux port: XBAR1_INOUT34 of instance: XBAR1</description>
                   <value>0x6</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>ALT7_sfa_ipp_do_atx_clk_under_test</name>
-                  <description>Select mux mode: ALT7 mux port: SFA_ipp_do_atx_clk_under_test of instance: sfa</description>
-                  <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT9_qtimer2_TIMER1</name>
@@ -137321,8 +137349,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_video_mux_EXT_DCIC1</name>
-                  <description>Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC1 of instance: VIDEO_MUX</description>
+                  <name>ALT9_MIPI_DSI_DCIC</name>
+                  <description>Select mux mode: ALT9 mux port: MIPI_DSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -137405,8 +137433,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_video_mux_EXT_DCIC2</name>
-                  <description>Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC2 of instance: VIDEO_MUX</description>
+                  <name>ALT9_PCSI_DCIC</name>
+                  <description>Select mux mode: ALT9 mux port: PCSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -138200,8 +138228,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_pit1_TRIGGER0</name>
-                  <description>Select mux mode: ALT1 mux port: PIT1_TRIGGER0 of instance: PIT1</description>
+                  <name>ALT1_PIT1_TRIGGER00</name>
+                  <description>Select mux mode: ALT1 mux port: PIT1_TRIGGER00 of instance: PIT1</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -138317,6 +138345,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT8_flexio2_FLEXIO14</name>
                   <description>Select mux mode: ALT8 mux port: FLEXIO2_D14 of instance: FLEXIO2</description>
                   <value>0x8</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>ALT9_CCM_ENET_REF_CLK_25</name>
+                  <description>Select mux mode: ALT9 mux port: CCM_ENET_REF_CLK_25 of instance: CCM</description>
+                  <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT10_gpio9_IO13</name>
@@ -139530,8 +139563,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_video_mux_EXT_DCIC1</name>
-                  <description>Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC1 of instance: VIDEO_MUX</description>
+                  <name>ALT9_MIPI_DSI_DCIC</name>
+                  <description>Select mux mode: ALT9 mux port: MIPI_DSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -139614,8 +139647,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x8</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT9_video_mux_EXT_DCIC2</name>
-                  <description>Select mux mode: ALT9 mux port: VIDEO_MUX_EXT_DCIC2 of instance: VIDEO_MUX</description>
+                  <name>ALT9_PCSI_DCIC</name>
+                  <description>Select mux mode: ALT9 mux port: PCSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -139935,8 +139968,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO0</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO00 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO0</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO00 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140014,8 +140047,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO1</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO01 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO1</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO01 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140093,8 +140126,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO2</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO02 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO2</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO02 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140167,8 +140200,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO3</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO03 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO3</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO03 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140241,8 +140274,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO4</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO04 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO4</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO04 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140315,8 +140348,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO5</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO05 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO5</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO05 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140394,8 +140427,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO6</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO06 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO6</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO06 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140473,8 +140506,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO7</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO07 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO7</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO07 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140552,8 +140585,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO8</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO08 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO8</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO08 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140641,8 +140674,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO9</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO09 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO9</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO09 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140715,8 +140748,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO10</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO10 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO10</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO10 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140789,8 +140822,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO11</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO11 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO11</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO11 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140863,8 +140896,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO12</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO12 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO12</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO12 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140937,8 +140970,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO13</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO13 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO13</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO13 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141011,8 +141044,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO14</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO14 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO14</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO14 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141085,8 +141118,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO15</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO15 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO15</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO15 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141159,8 +141192,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO16</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO16 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO16</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO16 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141243,8 +141276,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO17</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO17 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO17</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO17 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141322,8 +141355,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO18</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO18 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO18</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO18 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141401,8 +141434,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO19</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO19 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO19</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO19 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141480,8 +141513,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO20</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO20 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO20</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO20 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141554,8 +141587,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO21</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO21 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO21</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO21 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141633,8 +141666,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO22</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO22 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO22</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO22 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141717,8 +141750,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO23</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO23 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO23</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO23 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141801,8 +141834,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO24</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO24 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO24</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO24 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141880,8 +141913,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO25</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO25 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO25</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO25 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141959,8 +141992,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO26</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO26 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO26</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO26 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142038,8 +142071,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO27</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO27 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO27</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO27 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142122,8 +142155,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO28</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO28 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO28</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO28 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142211,8 +142244,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO29</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO29 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO29</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO29 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142300,8 +142333,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO30</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO30 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO30</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO30 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142389,8 +142422,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux4_IO31</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX4_IO31 of instance: GPIO_MUX4</description>
+                  <name>ALT5_GPIO4_IO31</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO4_IO31 of instance: GPIO4</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142478,8 +142511,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO0</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO00 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO0</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO00 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142567,8 +142600,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO1</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO01 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO1</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO01 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142651,8 +142684,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO2</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO02 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO2</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO02 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142664,6 +142697,11 @@ SPDX-License-Identifier: BSD-3-Clause
                   <name>ALT8_EWM_OUT_B</name>
                   <description>Select mux mode: ALT8 mux port: EWM_OUT_B of instance: EWM</description>
                   <value>0x8</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>ALT9_CCM_ENET_REF_CLK_25</name>
+                  <description>Select mux mode: ALT9 mux port: CCM_ENET_REF_CLK_25 of instance: CCM</description>
+                  <value>0x9</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ALT10_gpio11_IO2</name>
@@ -142715,8 +142753,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit1_TRIGGER3</name>
-                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER3 of instance: PIT1</description>
+                  <name>ALT2_pit1_TRIGGER03</name>
+                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER03 of instance: PIT1</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142730,8 +142768,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO3</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO03 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO3</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO03 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142794,8 +142832,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit1_TRIGGER2</name>
-                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER2 of instance: PIT1</description>
+                  <name>ALT2_pit1_TRIGGER02</name>
+                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER02 of instance: PIT1</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142809,8 +142847,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO4</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO04 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO4</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO04 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142873,8 +142911,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit1_TRIGGER1</name>
-                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER1 of instance: PIT1</description>
+                  <name>ALT2_pit1_TRIGGER01</name>
+                  <description>Select mux mode: ALT2 mux port: PIT1_TRIGGER01 of instance: PIT1</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142888,8 +142926,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO5</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO05 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO5</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO05 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142962,8 +143000,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO6</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO06 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO6</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO06 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143041,8 +143079,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO7</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO07 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO7</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO07 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143115,8 +143153,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO8</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO08 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO8</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO08 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143189,8 +143227,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO9</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO09 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO9</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO09 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143268,8 +143306,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO10</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO10 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO10</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO10 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143347,8 +143385,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO11</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO11 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO11</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO11 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143431,8 +143469,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO12</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO12 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO12</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO12 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143515,8 +143553,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO13</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO13 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO13</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO13 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143594,8 +143632,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO14</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO14 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO14</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO14 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143668,8 +143706,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_video_mux_EXT_DCIC1</name>
-                  <description>Select mux mode: ALT3 mux port: VIDEO_MUX_EXT_DCIC1 of instance: VIDEO_MUX</description>
+                  <name>ALT3_MIPI_DSI_DCIC</name>
+                  <description>Select mux mode: ALT3 mux port: MIPI_DSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143678,8 +143716,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO15</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO15 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO15</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO15 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -143752,18 +143790,18 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_video_mux_EXT_DCIC2</name>
-                  <description>Select mux mode: ALT3 mux port: VIDEO_MUX_EXT_DCIC2 of instance: VIDEO_MUX</description>
+                  <name>ALT3_PCSI_DCIC</name>
+                  <description>Select mux mode: ALT3 mux port: PCSI_DCIC of instance: VIDEO_MUX</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT4_pit1_TRIGGER0</name>
-                  <description>Select mux mode: ALT4 mux port: PIT1_TRIGGER0 of instance: PIT1</description>
+                  <name>ALT4_pit1_TRIGGER00</name>
+                  <description>Select mux mode: ALT4 mux port: PIT1_TRIGGER00 of instance: PIT1</description>
                   <value>0x4</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux5_IO16</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX5_IO16 of instance: GPIO_MUX5</description>
+                  <name>ALT5_GPIO5_IO16</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO5_IO16 of instance: GPIO5</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -174682,10 +174720,6 @@ SPDX-License-Identifier: BSD-3-Clause
       <interrupt>
         <name>GPIO6_Combined_0_15</name>
         <value>61</value>
-      </interrupt>
-      <interrupt>
-        <name>GPIO6_Combined_16_31</name>
-        <value>62</value>
       </interrupt>
     </peripheral>
     <peripheral derivedFrom="GPIO1">
@@ -360919,8 +360953,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT1_mic_CLK</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_CLK of instance: MIC</description>
+                  <name>ALT1_PDM_CLK</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_CLK of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -360929,8 +360963,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO0</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO00 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO0</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO00 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -360983,8 +361017,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT1_mic_BITSTREAM0</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_BITSTREAM0 of instance: MIC</description>
+                  <name>ALT1_PDM_DATA0</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_DATA0 of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -360993,8 +361027,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO1</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO01 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO1</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO01 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361062,8 +361096,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO2</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO02 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO2</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO02 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361126,8 +361160,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO3</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO03 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO3</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO03 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361185,8 +361219,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO4</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO04 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO4</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO04 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361244,13 +361278,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO5</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO05 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO5</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO05 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_nmi_glue_NMI</name>
-                  <description>Select mux mode: ALT7 mux port: NMI_GLUE_NMI of instance: nmi_glue</description>
+                  <name>ALT7_NMI</name>
+                  <description>Select mux mode: ALT7 mux port: NMI of instance: nmi_glue</description>
                   <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361308,13 +361342,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO6</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO06 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO6</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO06 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_pit2_TRIGGER3</name>
-                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER3 of instance: PIT2</description>
+                  <name>ALT7_pit2_TRIGGER03</name>
+                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER03 of instance: PIT2</description>
                   <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361377,13 +361411,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO7</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO07 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO7</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO07 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_pit2_TRIGGER2</name>
-                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER2 of instance: PIT2</description>
+                  <name>ALT7_pit2_TRIGGER02</name>
+                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER02 of instance: PIT2</description>
                   <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361436,18 +361470,18 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT3_mic_CLK</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_CLK of instance: MIC</description>
+                  <name>ALT3_PDM_CLK</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_CLK of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO8</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO08 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO8</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO08 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_pit2_TRIGGER1</name>
-                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER1 of instance: PIT2</description>
+                  <name>ALT7_pit2_TRIGGER01</name>
+                  <description>Select mux mode: ALT7 mux port: PIT2_TRIGGER01 of instance: PIT2</description>
                   <value>0x7</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361500,18 +361534,18 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT2_pit2_TRIGGER0</name>
-                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER0 of instance: PIT2</description>
+                  <name>ALT2_pit2_TRIGGER00</name>
+                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER00 of instance: PIT2</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_mic_BITSTREAM0</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_BITSTREAM0 of instance: MIC</description>
+                  <name>ALT3_PDM_DATA0</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_DATA0 of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO9</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO09 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO9</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO09 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361559,8 +361593,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TRSTB</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TRSTB of instance: JTAG_MUX</description>
+                  <name>ALT0_jtag_TRSTB</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TRSTB of instance: JTAG_MUX</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361569,13 +361603,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_mic_BITSTREAM1</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_BITSTREAM1 of instance: MIC</description>
+                  <name>ALT3_PDM_DATA1</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_DATA1 of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO10</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO10 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO10</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO10 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361628,8 +361662,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TDO</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TDO of instance: JTAG_MUX</description>
+                  <name>ALT0_jtag_TDO</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TDO of instance: JTAG_MUX</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361638,13 +361672,13 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_mic_BITSTREAM2</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_BITSTREAM2 of instance: MIC</description>
+                  <name>ALT3_PDM_DATA2</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_DATA2 of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO11</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO11 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO11</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO11 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361702,23 +361736,23 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TDI</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TDI of instance: JTAG_MUX</description>
+                  <name>ALT0_jtag_TDI</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TDI of instance: JTAG_MUX</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_pit2_TRIGGER0</name>
-                  <description>Select mux mode: ALT1 mux port: PIT2_TRIGGER0 of instance: PIT2</description>
+                  <name>ALT1_pit2_TRIGGER00</name>
+                  <description>Select mux mode: ALT1 mux port: PIT2_TRIGGER00 of instance: PIT2</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT3_mic_BITSTREAM3</name>
-                  <description>Select mux mode: ALT3 mux port: MIC_BITSTREAM3 of instance: MIC</description>
+                  <name>ALT3_PDM_DATA3</name>
+                  <description>Select mux mode: ALT3 mux port: PDM_DATA3 of instance: PDM</description>
                   <value>0x3</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO12</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO12 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO12</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO12 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361771,23 +361805,23 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_MOD</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_MOD of instance: JTAG_MUX</description>
+                  <name>ALT0_jtag_MOD</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_MOD of instance: JTAG_MUX</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_mic_BITSTREAM1</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_BITSTREAM1 of instance: MIC</description>
+                  <name>ALT1_PDM_DATA1</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_DATA1 of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit2_TRIGGER1</name>
-                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER1 of instance: PIT2</description>
+                  <name>ALT2_pit2_TRIGGER01</name>
+                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER01 of instance: PIT2</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO13</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO13 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO13</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO13 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361840,23 +361874,23 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TCK</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TCK of instance: JTAG_MUX/SWD_CLK</description>
+                  <name>ALT0_jtag_TCK</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TCK of instance: JTAG_MUX/SWD_CLK</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_mic_BITSTREAM2</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_BITSTREAM2 of instance: MIC</description>
+                  <name>ALT1_PDM_DATA2</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_DATA2 of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit2_TRIGGER2</name>
-                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER2 of instance: PIT2</description>
+                  <name>ALT2_pit2_TRIGGER02</name>
+                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER02 of instance: PIT2</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO14</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO14 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO14</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO14 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -361909,23 +361943,23 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_jtag_mux_TMS</name>
-                  <description>Select mux mode: ALT0 mux port: JTAG_MUX_TMS of instance: JTAG_MUX/SWD_DIO</description>
+                  <name>ALT0_jtag_TMS</name>
+                  <description>Select mux mode: ALT0 mux port: JTAG_TMS of instance: JTAG_MUX/SWD_DIO</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT1_mic_BITSTREAM3</name>
-                  <description>Select mux mode: ALT1 mux port: MIC_BITSTREAM3 of instance: MIC</description>
+                  <name>ALT1_PDM_DATA3</name>
+                  <description>Select mux mode: ALT1 mux port: PDM_DATA3 of instance: PDM</description>
                   <value>0x1</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT2_pit2_TRIGGER3</name>
-                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER3 of instance: PIT2</description>
+                  <name>ALT2_pit2_TRIGGER03</name>
+                  <description>Select mux mode: ALT2 mux port: PIT2_TRIGGER03 of instance: PIT2</description>
                   <value>0x2</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT5_gpio_mux6_IO15</name>
-                  <description>Select mux mode: ALT5 mux port: GPIO_MUX6_IO15 of instance: GPIO_MUX6</description>
+                  <name>ALT5_GPIO6_IO15</name>
+                  <description>Select mux mode: ALT5 mux port: GPIO6_IO15 of instance: GPIO6</description>
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -364757,7 +364791,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_0</name>
-          <description>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_0 DAISY Register</description>
+          <description>PDM_DATA0 DAISY Register</description>
           <addressOffset>0xB4</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -364787,7 +364821,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_1</name>
-          <description>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_1 DAISY Register</description>
+          <description>PDM_DATA1 DAISY Register</description>
           <addressOffset>0xB8</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -364817,7 +364851,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_2</name>
-          <description>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_2 DAISY Register</description>
+          <description>PDM_DATA2 DAISY Register</description>
           <addressOffset>0xBC</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -364847,7 +364881,7 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
         <register>
           <name>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_3</name>
-          <description>MIC_IPP_IND_MIC_PDM_BITSTREAM_SELECT_INPUT_3 DAISY Register</description>
+          <description>PDM_DATA3 DAISY Register</description>
           <addressOffset>0xC0</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -389895,8 +389929,8 @@ SPDX-License-Identifier: BSD-3-Clause
                   <value>0x5</value>
                 </enumeratedValue>
                 <enumeratedValue>
-                  <name>ALT7_nmi_glue_NMI</name>
-                  <description>Select mux mode: ALT7 mux port: NMI_GLUE_NMI of instance: NMI_GLUE</description>
+                  <name>ALT7_NMI</name>
+                  <description>Select mux mode: ALT7 mux port: NMI of instance: NMI_GLUE</description>
                   <value>0x7</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -389939,8 +389973,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_snvs_lp_PMIC_ON_REQ</name>
-                  <description>Select mux mode: ALT0 mux port: SNVS_LP_PMIC_ON_REQ of instance: SNVS_LP</description>
+                  <name>ALT0_PMIC_ON_REQ</name>
+                  <description>Select mux mode: ALT0 mux port: PMIC_ON_REQ of instance: SNVS_LP</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -389988,8 +390022,8 @@ SPDX-License-Identifier: BSD-3-Clause
               <access>read-write</access>
               <enumeratedValues>
                 <enumeratedValue>
-                  <name>ALT0_ccm_PMIC_VSTBY_REQ</name>
-                  <description>Select mux mode: ALT0 mux port: CCM_PMIC_VSTBY_REQ of instance: CCM</description>
+                  <name>ALT0_PMIC_VSTBY_REQ</name>
+                  <description>Select mux mode: ALT0 mux port: PMIC_VSTBY_REQ of instance: CCM</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -554476,7 +554510,7 @@ SPDX-License-Identifier: BSD-3-Clause
         <value>61</value>
       </interrupt>
       <interrupt>
-        <name>GPIO6_Combined_16_31</name>
+        <name>Reserved78</name>
         <value>62</value>
       </interrupt>
       <interrupt>
@@ -554568,7 +554602,7 @@ SPDX-License-Identifier: BSD-3-Clause
         <value>86</value>
       </interrupt>
       <interrupt>
-        <name>LPSR_LP0_BROWNOUT</name>
+        <name>Reserved103</name>
         <value>87</value>
       </interrupt>
       <interrupt>

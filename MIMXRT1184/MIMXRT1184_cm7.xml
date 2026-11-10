@@ -739937,36 +739937,6 @@ SPDX-License-Identifier: BSD-3-Clause
       </interrupt>
     </peripheral>
     <peripheral derivedFrom="TPM3">
-      <name>TPM5</name>
-      <description>TPM</description>
-      <groupName>TPM</groupName>
-      <baseAddress>0x42500000</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x88</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <interrupt>
-        <name>TPM5</name>
-        <value>77</value>
-      </interrupt>
-    </peripheral>
-    <peripheral derivedFrom="TPM3">
-      <name>TPM6</name>
-      <description>TPM</description>
-      <groupName>TPM</groupName>
-      <baseAddress>0x42510000</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x88</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <interrupt>
-        <name>TPM6</name>
-        <value>78</value>
-      </interrupt>
-    </peripheral>
-    <peripheral derivedFrom="TPM3">
       <name>TPM1</name>
       <description>TPM</description>
       <groupName>TPM</groupName>
@@ -882525,19 +882495,18 @@ SPDX-License-Identifier: BSD-3-Clause
       </registers>
     </peripheral>
     <peripheral>
-      <name>USDHC1</name>
+      <name>USDHC2</name>
       <description>uSDHC</description>
       <groupName>USDHC</groupName>
-      <headerStructName>USDHC</headerStructName>
-      <baseAddress>0x42850000</baseAddress>
+      <baseAddress>0x42860000</baseAddress>
       <addressBlock>
         <offset>0</offset>
         <size>0x160</size>
         <usage>registers</usage>
       </addressBlock>
       <interrupt>
-        <name>USDHC1</name>
-        <value>86</value>
+        <name>USDHC2</name>
+        <value>87</value>
       </interrupt>
       <registers>
         <register>
@@ -887370,21 +887339,6 @@ SPDX-License-Identifier: BSD-3-Clause
           </fields>
         </register>
       </registers>
-    </peripheral>
-    <peripheral derivedFrom="USDHC1">
-      <name>USDHC2</name>
-      <description>uSDHC</description>
-      <groupName>USDHC</groupName>
-      <baseAddress>0x42860000</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x160</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <interrupt>
-        <name>USDHC2</name>
-        <value>87</value>
-      </interrupt>
     </peripheral>
     <peripheral>
       <name>MSGINTR1</name>
@@ -957574,7 +957528,6 @@ SPDX-License-Identifier: BSD-3-Clause
       <name>USB_OTG1</name>
       <description>USBC</description>
       <groupName>USB</groupName>
-      <headerStructName>USB</headerStructName>
       <baseAddress>0x42C80000</baseAddress>
       <addressBlock>
         <offset>0</offset>
@@ -960445,26 +960398,10 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
       </registers>
     </peripheral>
-    <peripheral derivedFrom="USB_OTG1">
-      <name>USB_OTG2</name>
-      <description>USBC</description>
-      <groupName>USB</groupName>
-      <baseAddress>0x42C90000</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x1E0</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <interrupt>
-        <name>USB_OTG2</name>
-        <value>214</value>
-      </interrupt>
-    </peripheral>
     <peripheral>
       <name>USBNC_OTG1</name>
       <description>USBNC</description>
       <groupName>USBNC</groupName>
-      <headerStructName>USBNC</headerStructName>
       <baseAddress>0x42C80200</baseAddress>
       <addressBlock>
         <offset>0</offset>
@@ -960840,22 +960777,10 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
       </registers>
     </peripheral>
-    <peripheral derivedFrom="USBNC_OTG1">
-      <name>USBNC_OTG2</name>
-      <description>USBNC</description>
-      <groupName>USBNC</groupName>
-      <baseAddress>0x42C90200</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x14</size>
-        <usage>registers</usage>
-      </addressBlock>
-    </peripheral>
     <peripheral>
       <name>USBPHY1</name>
       <description>USBPHY</description>
       <groupName>USBPHY</groupName>
-      <headerStructName>USBPHY</headerStructName>
       <baseAddress>0x42CA0000</baseAddress>
       <addressBlock>
         <offset>0</offset>
@@ -966805,21 +966730,6 @@ SPDX-License-Identifier: BSD-3-Clause
         </register>
       </registers>
     </peripheral>
-    <peripheral derivedFrom="USBPHY1">
-      <name>USBPHY2</name>
-      <description>USBPHY</description>
-      <groupName>USBPHY</groupName>
-      <baseAddress>0x42CB0000</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x140</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <interrupt>
-        <name>USBPHY2</name>
-        <value>213</value>
-      </interrupt>
-    </peripheral>
     <peripheral>
       <name>USBHSDCD1</name>
       <description>USBDCD</description>
@@ -968940,21 +968850,6 @@ SPDX-License-Identifier: BSD-3-Clause
       <interrupt>
         <name>ACMP3</name>
         <value>202</value>
-      </interrupt>
-    </peripheral>
-    <peripheral derivedFrom="CMP1">
-      <name>CMP4</name>
-      <description>ACMP</description>
-      <groupName>CMP</groupName>
-      <baseAddress>0x42DF0000</baseAddress>
-      <addressBlock>
-        <offset>0</offset>
-        <size>0x18</size>
-        <usage>registers</usage>
-      </addressBlock>
-      <interrupt>
-        <name>ACMP4</name>
-        <value>203</value>
       </interrupt>
     </peripheral>
     <peripheral>
