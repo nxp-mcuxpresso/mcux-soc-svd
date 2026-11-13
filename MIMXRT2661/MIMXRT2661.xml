@@ -9,7 +9,7 @@ Copyright 2016-2026 NXP
 SPDX-License-Identifier: BSD-3-Clause
   </licenseText>
   <cpu>
-    <name>other</name>
+    <name>CM85</name>
     <revision>r2p0</revision>
     <endian>little</endian>
     <mpuPresent>true</mpuPresent>
